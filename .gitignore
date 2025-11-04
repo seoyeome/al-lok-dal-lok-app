@@ -65,3 +65,13 @@ pubspec.lock
 # Xcode workspace settings
 **/xcshareddata/IDEWorkspaceChecks.plist
 **/xcshareddata/WorkspaceSettings.xcsettings
+**/xcworkspacedata/contents.xcworkspacedata
+
+# Xcode project files (auto-generated)
+**/project.pbxproj
+**/Runner.xcscheme
+**/xcschemes/Runner.xcscheme
+
+# macOS Flutter config files (auto-generated)
+macos/Flutter/Flutter-Debug.xcconfig
+macos/Flutter/Flutter-Release.xcconfig
