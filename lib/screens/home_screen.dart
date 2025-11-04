@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_svg/flutter_svg.dart';
 
 class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key});
@@ -62,10 +63,10 @@ class _HomeScreenState extends State<HomeScreen> {
             padding: EdgeInsets.zero,
             constraints: const BoxConstraints(),
           ),
-          // 알록달록 로고 - PNG 이미지
-          Image.asset(
-            'assets/images/logo.png',
-            height: 50,
+          // 알록달록 로고 - SVG 이미지
+          SvgPicture.asset(
+            'assets/images/logo.svg',
+            height: 41,
             fit: BoxFit.contain,
           ),
           Container(

@@ -48,11 +48,20 @@ app.*.map.json
 # Firebase configuration (contains sensitive data)
 android/app/google-services.json
 ios/Runner/GoogleService-Info.plist
+macos/Runner/GoogleService-Info.plist
 
 # Generated files
 **/generated_plugin_registrant.cc
 **/generated_plugins.cmake
 **/GeneratedPluginRegistrant.swift
 
-# Dependency lock file
+# Dependency lock files
 pubspec.lock
+**/Podfile.lock
+
+# Flutter metadata
+.metadata
+
+# Xcode workspace settings
+**/xcshareddata/IDEWorkspaceChecks.plist
+**/xcshareddata/WorkspaceSettings.xcsettings
